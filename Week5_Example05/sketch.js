@@ -61,8 +61,7 @@ function draw() {
   }
 
   // --- view state (data-driven smoothing) ---
-  cam.followSideScrollerX(player.x, level.camLerp);
-  cam.y = 0;
+  cam.follow(player.x, player.y, level.camLerp);
   cam.clampToWorld(level.w, level.h);
 
   // --- draw ---
