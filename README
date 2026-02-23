@@ -1,0 +1,36 @@
+## Project Title
+
+Side Quest Week 5: Camera movements
+
+## Author
+
+Anisha Thiruselvam
+
+## Description
+
+This p5.js project shows the square have movement with the use of a trailing gradient behind it. It also includes a backgroung showing calmness with the colours and smoothness in motion. It is able to zoom in and out as well using the keys Q and E.
+
+---
+
+## Interaction Instructions
+
+Use the key Q and E to zoom in and out.
+Use the arrow keys to move the square to see them motion
+
+---
+
+## Learning Goals
+
+- Showing a mediative camera experience successfully.
+
+---
+
+## Assets
+
+N/A
+
+---
+
+## GenAI
+
+The code was written by GenAI but with some edits made by Anisha Thiruselvam.
